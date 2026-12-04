@@ -1,4 +1,5 @@
 site_name: www.yamano.dev
+site_url: https://www.yamano.dev/
 theme:
   name: material
   palette: 
