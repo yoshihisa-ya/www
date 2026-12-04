@@ -1,4 +1,5 @@
 site_name: www.yamano.dev
+site_url: https://www.yamano.dev/
 theme:
   name: material
   palette: 
@@ -26,7 +27,7 @@ extra:
       link: https://github.com/yoshihisa-ya/
     - icon: fontawesome/brands/facebook
       link: https://www.facebook.com/yoshihisa.yamano
-copyright: Copyright &copy; 2023 Yoshihisa Yamano
+copyright: Copyright &copy; 2023-2026 Yoshihisa Yamano
 
 nav:
   - Home: index.md
