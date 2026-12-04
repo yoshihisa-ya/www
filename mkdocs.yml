@@ -37,10 +37,6 @@ copyright: Copyright &copy; 2023-2026 Yoshihisa Yamano
 
 nav:
   - Home: index.md
-  - Linux:
-    - linux/index.md
-    - Arch Linux:
-      - Install: linux/archlinux/install.md
   - Blog: https://blog.yamano.dev/
 
 markdown_extensions:
