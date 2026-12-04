@@ -15,12 +15,12 @@ hide:
 
 ## Other
 - [Blog](https://blog.yamano.dev/)
-- [Twitter](https://twitter.com/yoshihisa_ya)
+- [X (Twitter)](https://x.com/yoshihisa_ya)
 - [GitHub](https://github.com/yoshihisa-ya/)
 - [GitLab](https://gitlab.com/yoshihisa-ya)
 - [Facebook](https://www.facebook.com/yoshihisa.yamano)
 - [Bluesky](https://bsky.app/profile/yamano.dev)
-- [Threads](https://www.threads.net/@yoshihisa_ya)
+- [Threads](https://www.threads.com/@yoshihisa_ya)
 
 !!! note "yamano.dev および SNS について"
 
