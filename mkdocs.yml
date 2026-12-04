@@ -21,12 +21,18 @@ theme:
     - navigation.tabs.sticky
 extra:
   social:
-    - icon: fontawesome/brands/twitter
+    - icon: fontawesome/brands/x-twitter
       link: https://x.com/yoshihisa_ya
     - icon: fontawesome/brands/github
       link: https://github.com/yoshihisa-ya/
+    - icon: fontawesome/brands/gitlab
+      link: https://gitlab.com/yoshihisa-ya
     - icon: fontawesome/brands/facebook
       link: https://www.facebook.com/yoshihisa.yamano
+    - icon: fontawesome/brands/bluesky
+      link: https://bsky.app/profile/yamano.dev
+    - icon: fontawesome/brands/threads
+      link: https://www.threads.com/@yoshihisa_ya
 copyright: Copyright &copy; 2023-2026 Yoshihisa Yamano
 
 nav:
